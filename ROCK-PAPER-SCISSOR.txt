@@ -1,0 +1,42 @@
+#Simple rock ,paper ,scissor game
+
+x=input("Enter your move:")
+z=['Rock','Scissor','Paper']
+y={'Rock','Scissor','Paper'}
+a=y.pop()
+
+if x in z:
+    if x=='Rock' and a=='Rock':
+        print(f'My move is {a}.Your move is {x}.the match is drawn.')
+        
+    if x=='Rock' and a=='Scissor':
+        print(f'My move is {a}.Your move is {x}.You win the match.')
+        
+    if x=='Rock' and a=='Paper':
+        print(f'My move is {a}.Your move is {x}.I win.')
+        
+    if x=='Paper' and a=='Rock':
+        print(f'My move is {a}.Your move is {x}.You win.')
+        
+    if x=='Paper' and a=='Paper':
+        print(f'My move is {a}.Your move is {x}.the match is drawn')
+        
+    if x=='Paper' and a=='Scissor':
+        print(f'My move is {a}.Your move is {x}.I win.')
+        
+    if x=='Scisssor' and a=='Rock':
+        print(f'My move is {a}.Your move is {x}.I win.')
+        
+    if x=='Scissor' and a=='Scissor':
+        print(f'My move is {a}.Your move is {x}.the match is drawn')
+        
+    if x=='Scissor' and a=='Paper':
+        print(f'My move is {a}.Your move is {x}.You win.')
+        
+else:
+    print('Wrong move.')
+        
+print("Thanks for playing!!")   
+
+
+
